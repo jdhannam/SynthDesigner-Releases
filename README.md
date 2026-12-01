@@ -1,5 +1,3 @@
-# SynthDesigner-Releases
-
 # Synth Designer — download
 Go to **Releases** (right-hand side of this page) and open the newest one.
 **Windows:** download the file ending in -win-Setup.exe and run it.
